@@ -1,0 +1,9 @@
+.app-container {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.main-content {
+  padding-top: 80px;
+  padding-bottom: 40px;
+}

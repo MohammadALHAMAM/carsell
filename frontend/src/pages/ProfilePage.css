@@ -1,0 +1,20 @@
+.profile-container {
+  padding-top: 80px;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.profile-avatar {
+  font-size: 80px;
+  line-height: 1;
+}
+
+.avatar-icon {
+  display: inline-block;
+  width: 120px;
+  height: 120px;
+  line-height: 120px;
+  border-radius: 50%;
+  background-color: #e9ecef;
+  font-size: 70px;
+}
